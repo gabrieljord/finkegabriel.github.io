@@ -21,7 +21,7 @@
 
 <style>
 	.model-embed {
-		margin: 1.5rem 0;
+		margin: 1.75rem 0;
 	}
 	.model-frame {
 		display: flex;
@@ -30,33 +30,35 @@
 		justify-content: center;
 		gap: 0.75rem;
 		padding: 2rem 1.25rem;
-		background: rgba(10, 28, 25, 0.9);
-		border: 1px dashed rgba(51, 255, 178, 0.35);
-		border-radius: 8px;
+		background: var(--surface);
+		border: 1px dashed var(--border-strong);
+		border-radius: 10px;
 		text-align: center;
 	}
 	.model-note {
 		margin: 0;
-		font-size: 0.8rem;
-		color: rgba(255, 255, 255, 0.7);
+		font-size: 0.84rem;
+		color: var(--text-muted);
 		word-break: break-all;
 	}
 	.model-link {
 		display: inline-block;
-		padding: 0.45rem 0.9rem;
-		border: 1px solid var(--accent-cyan, #33ffb2);
-		border-radius: 4px;
-		color: var(--accent-cyan, #33ffb2);
+		padding: 0.48rem 0.95rem;
+		border: 1px solid var(--border-strong);
+		background: var(--accent-soft);
+		border-radius: 6px;
+		color: var(--accent);
 		text-decoration: none;
-		font-size: 0.85rem;
+		font-size: 0.86rem;
+		font-weight: 500;
 	}
 	.model-link:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 	figcaption {
-		margin-top: 0.5rem;
-		font-size: 0.75rem;
-		color: rgba(255, 255, 255, 0.55);
+		margin-top: 0.55rem;
+		font-size: 0.8rem;
+		color: var(--text-subtle);
 	}
 </style>

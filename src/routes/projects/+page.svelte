@@ -13,6 +13,6 @@
 	}
 	h1 {
 		margin: 0;
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--text-strong);
 	}
 </style>

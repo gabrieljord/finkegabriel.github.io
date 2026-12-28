@@ -32,17 +32,19 @@
 
 <style>
 	.page-head {
-		margin-bottom: 1.75rem;
+		margin-bottom: 2rem;
 	}
 	h1 {
-		margin: 0 0 0.4rem;
-		font-size: 1.6rem;
-		color: var(--accent-cyan, #33ffb2);
+		margin: 0 0 0.45rem;
+		font-size: 1.85rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+		color: var(--text-strong);
 	}
 	.page-head p {
 		margin: 0;
-		font-size: 0.9rem;
-		color: rgba(255, 255, 255, 0.7);
+		font-size: 0.96rem;
+		color: var(--text-muted);
 	}
 	.list {
 		display: flex;
@@ -50,31 +52,41 @@
 		gap: 0.9rem;
 	}
 	.item-card {
-		padding: 1.2rem 1.4rem;
-		background: rgba(10, 28, 25, 0.72);
-		border: 1px solid rgba(51, 255, 178, 0.2);
-		border-radius: 8px;
+		padding: 1.3rem 1.5rem;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: 10px;
+		transition:
+			border-color 0.15s ease,
+			background-color 0.15s ease;
+	}
+	.item-card:hover {
+		background: var(--surface-hover);
+		border-color: var(--border-strong);
 	}
 	.date {
+		font-family: var(--font-mono);
 		font-size: 0.74rem;
-		color: rgba(255, 255, 255, 0.52);
+		color: var(--text-subtle);
 	}
 	h2 {
-		margin: 0.25rem 0 0.4rem;
-		font-size: 1.1rem;
+		margin: 0.3rem 0 0.45rem;
+		font-size: 1.14rem;
+		font-weight: 600;
 	}
 	h2 a {
-		color: #f3fff9;
+		color: var(--text-strong);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	h2 a:hover {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 	}
 	.item-card p {
-		margin: 0 0 0.65rem;
-		font-size: 0.86rem;
-		line-height: 1.55;
-		color: rgba(255, 255, 255, 0.74);
+		margin: 0 0 0.75rem;
+		font-size: 0.92rem;
+		line-height: 1.6;
+		color: var(--text-muted);
 	}
 	.tags {
 		display: flex;
@@ -85,10 +97,12 @@
 		padding: 0;
 	}
 	.tags li {
-		padding: 0.12rem 0.45rem;
-		font-size: 0.7rem;
-		border: 1px solid rgba(51, 255, 178, 0.18);
+		padding: 0.14rem 0.48rem;
+		font-family: var(--font-mono);
+		font-size: 0.72rem;
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--border);
 		border-radius: 4px;
-		color: rgba(255, 255, 255, 0.65);
+		color: var(--text-subtle);
 	}
 </style>

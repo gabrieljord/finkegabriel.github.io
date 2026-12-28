@@ -59,91 +59,91 @@
 
 <style>
 	.profile-card {
-		background: rgba(10, 28, 25, 0.9);
-		border: 1px solid rgba(51, 255, 178, 0.25);
+		background: var(--surface);
+		border: 1px solid var(--border);
 		border-radius: 10px;
 		width: 100%;
-		max-width: 800px;
+		max-width: 780px;
 		margin: 0 auto;
-		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
 		overflow: hidden;
 	}
 	.cover-photo {
-		height: 120px;
-		background: linear-gradient(135deg, #144f18 0%, #0a1c19 55%, #123e36 100%);
-		border-bottom: 1px solid rgba(51, 255, 178, 0.2);
+		height: 112px;
+		background: linear-gradient(135deg, #1b2824 0%, #151d1b 55%, #1d2a26 100%);
+		border-bottom: 1px solid var(--border);
 	}
 	.profile-info {
-		padding: 1.25rem 1.5rem 1.75rem;
+		padding: 1.35rem 1.6rem 1.8rem;
 		position: relative;
 	}
 	.profile-img {
-		width: 120px;
-		height: 120px;
+		width: 112px;
+		height: 112px;
 		border-radius: 50%;
-		border: 3px solid var(--accent-cyan, #33ffb2);
+		border: 3px solid var(--surface);
+		box-shadow: 0 0 0 1px var(--border-strong);
 		position: absolute;
-		top: -60px;
-		left: 1.5rem;
+		top: -56px;
+		left: 1.6rem;
 		object-fit: cover;
-		background: var(--bg-dark, #0a1c19);
-		box-shadow: 0 0 18px rgba(51, 255, 178, 0.3);
+		background: var(--bg);
 	}
 	.profile-details {
-		margin-left: 145px;
+		margin-left: 136px;
 		text-align: left;
 	}
 	h1 {
 		margin: 0 0 0.25rem;
-		font-size: 1.6rem;
-		color: var(--accent-cyan, #33ffb2);
+		font-size: 1.55rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+		color: var(--text-strong);
 	}
 	h3 {
 		margin: 0 0 0.75rem;
-		font-size: 0.95rem;
+		font-size: 0.92rem;
 		font-weight: 500;
-		color: rgba(255, 255, 255, 0.7);
+		color: var(--accent);
 	}
 	.about {
 		margin: 0.75rem 0 0;
-		font-size: 0.9rem;
-		line-height: 1.6;
-		color: #e0e0e0;
+		font-size: 0.94rem;
+		line-height: 1.68;
+		color: var(--text-muted);
 	}
 	.contact-info {
 		margin-top: 1.1rem;
 		display: flex;
 		flex-direction: column;
 		gap: 0.35rem;
-		font-size: 0.85rem;
-		color: rgba(255, 255, 255, 0.75);
+		font-size: 0.88rem;
+		color: var(--text-muted);
 	}
 	.contact-info a {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 		text-decoration: none;
 	}
 	.contact-info a:hover {
-		color: var(--neon, #00ff00);
+		color: var(--accent-hover);
 	}
 	.social-links {
-		margin-top: 1rem;
+		margin-top: 1.1rem;
 		display: flex;
-		gap: 1rem;
+		gap: 1.15rem;
 	}
 	.social-links a {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 		text-decoration: none;
-		font-size: 0.9rem;
-		font-weight: 600;
+		font-size: 0.88rem;
+		font-weight: 500;
 	}
 	.social-links a:hover {
-		color: var(--neon, #00ff00);
-		text-shadow: 0 0 8px rgba(0, 255, 0, 0.4);
+		color: var(--accent-hover);
 	}
 	@media (max-width: 600px) {
 		.profile-details {
 			margin-left: 0;
-			margin-top: 68px;
+			margin-top: 66px;
 			text-align: center;
 		}
 		.profile-img {

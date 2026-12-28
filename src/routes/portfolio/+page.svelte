@@ -38,7 +38,7 @@
 	hr {
 		width: 50%;
 		border: 0;
-		border-top: 1px solid rgba(51, 255, 178, 0.25);
+		border-top: 1px solid var(--border);
 	}
 	.links {
 		display: flex;
@@ -48,17 +48,17 @@
 	}
 	.portfolio-btn {
 		padding: 0.5rem 1rem;
-		border: 1px solid var(--accent-cyan, #33ffb2);
-		border-radius: 4px;
-		color: var(--accent-cyan, #33ffb2);
+		border: 1px solid var(--border-strong);
+		border-radius: 6px;
+		color: var(--accent);
 		text-decoration: none;
 		font-size: 0.9rem;
 		transition:
-			background 0.15s,
-			color 0.15s;
+			background-color 0.15s ease,
+			color 0.15s ease;
 	}
 	.portfolio-btn:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 </style>

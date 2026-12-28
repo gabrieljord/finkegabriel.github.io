@@ -147,12 +147,12 @@
 		margin: 0 0 0.85rem;
 	}
 	.markdown code {
-		background: rgba(51, 255, 178, 0.12);
+		background: rgba(255, 255, 255, 0.06);
 		padding: 0.1rem 0.35rem;
-		border-radius: 3px;
+		border-radius: 4px;
 		font-size: 0.85em;
 	}
 	.markdown a {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 	}
 </style>

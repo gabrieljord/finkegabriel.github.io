@@ -64,66 +64,73 @@
 
 <style>
 	.case-study {
-		max-width: 820px;
+		max-width: 72ch;
 		margin: 0 auto;
 	}
 	.back-link {
 		display: inline-block;
-		margin-bottom: 1.25rem;
-		font-size: 0.82rem;
-		color: rgba(255, 255, 255, 0.65);
+		margin-bottom: 1.5rem;
+		font-size: 0.86rem;
+		color: var(--text-subtle);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	.back-link:hover {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 	}
 	.cs-header {
-		padding-bottom: 1.5rem;
-		margin-bottom: 1.75rem;
-		border-bottom: 1px solid rgba(51, 255, 178, 0.25);
+		padding-bottom: 1.75rem;
+		margin-bottom: 2rem;
+		border-bottom: 1px solid var(--border);
 	}
 	.meta-row {
 		display: flex;
 		align-items: center;
 		gap: 0.75rem;
-		margin-bottom: 0.5rem;
+		margin-bottom: 0.65rem;
 	}
 	.date {
-		font-size: 0.78rem;
-		color: rgba(255, 255, 255, 0.55);
+		font-family: var(--font-mono);
+		font-size: 0.76rem;
+		color: var(--text-subtle);
 	}
 	.badge {
-		padding: 0.15rem 0.55rem;
+		padding: 0.18rem 0.6rem;
 		border-radius: 999px;
-		font-size: 0.72rem;
-		font-weight: 600;
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		font-weight: 500;
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 	h1 {
-		margin: 0 0 0.65rem;
-		font-size: clamp(1.5rem, 3.5vw, 2.1rem);
-		color: #f3fff9;
+		margin: 0 0 0.75rem;
+		font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+		font-weight: 600;
+		line-height: 1.2;
+		letter-spacing: -0.025em;
+		color: var(--text-strong);
 	}
 	.summary {
-		margin: 0 0 1rem;
-		font-size: 0.96rem;
-		line-height: 1.6;
-		color: rgba(255, 255, 255, 0.78);
+		margin: 0 0 1.2rem;
+		font-size: 1.04rem;
+		line-height: 1.65;
+		color: var(--text-muted);
 	}
 	.primary-cta {
 		display: inline-block;
-		margin-bottom: 1rem;
-		padding: 0.55rem 1.05rem;
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		margin-bottom: 1.15rem;
+		padding: 0.58rem 1.1rem;
+		background: var(--accent);
+		color: var(--accent-ink);
 		font-weight: 600;
-		font-size: 0.85rem;
-		border-radius: 4px;
+		font-size: 0.88rem;
+		border-radius: 6px;
 		text-decoration: none;
+		transition: background-color 0.15s ease;
 	}
 	.primary-cta:hover {
-		background: var(--accent-cyan-light, #66ffb2);
+		background: var(--accent-hover);
 	}
 	.tags {
 		display: flex;
@@ -134,52 +141,72 @@
 		padding: 0;
 	}
 	.tags li {
-		padding: 0.15rem 0.5rem;
+		padding: 0.16rem 0.5rem;
+		font-family: var(--font-mono);
 		font-size: 0.72rem;
-		border: 1px solid rgba(51, 255, 178, 0.25);
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--border);
 		border-radius: 4px;
-		color: rgba(255, 255, 255, 0.72);
+		color: var(--text-subtle);
 	}
 	.prose {
-		font-size: 0.93rem;
-		line-height: 1.7;
-		color: #e0e0e0;
+		font-size: 1rem;
+		line-height: 1.75;
+		color: var(--text);
+	}
+	.prose :global(p) {
+		margin: 0 0 1.15rem;
 	}
 	.prose :global(h2) {
-		margin: 2rem 0 0.65rem;
-		font-size: 1.2rem;
-		color: var(--accent-cyan, #33ffb2);
+		margin: 2.4rem 0 0.8rem;
+		font-size: 1.3rem;
+		font-weight: 600;
+		letter-spacing: -0.015em;
+		color: var(--text-strong);
 	}
 	.prose :global(h3) {
-		margin: 1.4rem 0 0.5rem;
-		font-size: 1rem;
-		color: var(--accent-cyan-light, #66ffb2);
+		margin: 1.75rem 0 0.6rem;
+		font-size: 1.06rem;
+		font-weight: 600;
+		color: var(--text-strong);
+	}
+	.prose :global(ul),
+	.prose :global(ol) {
+		padding-left: 1.35rem;
+		margin: 0 0 1.2rem;
+	}
+	.prose :global(li) {
+		margin-bottom: 0.4rem;
 	}
 	.prose :global(a) {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
+		text-decoration-thickness: 1px;
+		text-underline-offset: 3px;
 	}
 	.prose :global(a:hover) {
-		color: var(--neon, #00ff00);
+		color: var(--accent-hover);
 	}
 	.prose :global(code) {
-		background: rgba(51, 255, 178, 0.12);
-		padding: 0.1rem 0.35rem;
-		border-radius: 3px;
+		background: rgba(255, 255, 255, 0.06);
+		border: 1px solid var(--border);
+		padding: 0.12rem 0.38rem;
+		border-radius: 4px;
 		font-size: 0.86em;
+		color: var(--text-strong);
 	}
 	.prose :global(.inline-media) {
-		margin: 1.5rem auto;
+		margin: 1.75rem auto;
 		text-align: center;
 	}
 	.prose :global(.inline-media img) {
 		max-width: 100%;
 		height: auto;
-		border-radius: 12px;
-		border: 1px solid rgba(51, 255, 178, 0.25);
+		border-radius: 10px;
+		border: 1px solid var(--border);
 	}
 	.prose :global(.inline-media figcaption) {
-		margin-top: 0.45rem;
-		font-size: 0.78rem;
-		color: rgba(255, 255, 255, 0.58);
+		margin-top: 0.55rem;
+		font-size: 0.82rem;
+		color: var(--text-subtle);
 	}
 </style>

@@ -26,8 +26,8 @@
 		margin: 0;
 		overflow: hidden;
 		border-radius: 8px;
-		border: 1px solid rgba(51, 255, 178, 0.2);
-		background: rgba(0, 0, 0, 0.25);
+		border: 1px solid var(--border);
+		background: var(--surface);
 		aspect-ratio: 1;
 	}
 	.gallery-item img {

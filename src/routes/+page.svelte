@@ -21,7 +21,7 @@
 		</p>
 	</div>
 	<div class="hero-visual">
-		<WireframeGlobe size={160} />
+		<WireframeGlobe size={156} />
 	</div>
 </section>
 
@@ -121,37 +121,40 @@
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 2rem;
-		padding: 1.5rem 0 2.5rem;
-		border-bottom: 1px solid rgba(51, 255, 178, 0.16);
+		gap: 2.5rem;
+		padding: 1rem 0 2.75rem;
+		border-bottom: 1px solid var(--border);
 	}
 	.hero-copy {
-		max-width: 680px;
+		max-width: 660px;
 	}
 	.eyebrow {
-		margin: 0 0 0.65rem;
-		font-size: 0.82rem;
-		color: var(--accent-cyan, #33ffb2);
-		letter-spacing: 0.03em;
+		margin: 0 0 0.75rem;
+		font-family: var(--font-mono);
+		font-size: 0.78rem;
+		color: var(--accent);
+		letter-spacing: 0.02em;
 	}
 	h1 {
-		margin: 0 0 0.75rem;
-		font-size: clamp(1.85rem, 4vw, 2.5rem);
-		color: #f3fff9;
-		letter-spacing: -0.02em;
+		margin: 0 0 0.85rem;
+		font-size: clamp(2rem, 4vw, 2.6rem);
+		font-weight: 600;
+		line-height: 1.15;
+		color: var(--text-strong);
+		letter-spacing: -0.025em;
 	}
 	.bio {
 		margin: 0;
-		font-size: 0.96rem;
-		line-height: 1.65;
-		color: rgba(255, 255, 255, 0.78);
+		font-size: 1.02rem;
+		line-height: 1.7;
+		color: var(--text-muted);
 	}
 	.hero-visual {
 		flex-shrink: 0;
 	}
 
 	.showcase {
-		padding: 2.25rem 0;
+		padding: 2.5rem 0;
 	}
 	.showcase-grid {
 		display: grid;
@@ -161,15 +164,21 @@
 	.showcase-card {
 		display: flex;
 		flex-direction: column;
-		gap: 0.85rem;
-		padding: 1.5rem;
-		background: rgba(10, 28, 25, 0.84);
-		border: 1px solid rgba(51, 255, 178, 0.24);
-		border-radius: 8px;
-		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+		gap: 0.9rem;
+		padding: 1.6rem;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: 10px;
+		transition:
+			border-color 0.15s ease,
+			background-color 0.15s ease;
+	}
+	.showcase-card:hover {
+		background: var(--surface-hover);
+		border-color: var(--border-strong);
 	}
 	.showcase-card.flagship {
-		border-color: rgba(51, 255, 178, 0.5);
+		border-color: var(--border-strong);
 	}
 	.card-top {
 		display: flex;
@@ -179,38 +188,43 @@
 	}
 	.badge {
 		display: inline-block;
-		padding: 0.2rem 0.6rem;
+		padding: 0.22rem 0.65rem;
 		border-radius: 999px;
-		font-size: 0.72rem;
-		font-weight: 600;
-		color: var(--bg-dark, #0a1c19);
-		background: var(--accent-cyan, #33ffb2);
+		font-family: var(--font-mono);
+		font-size: 0.7rem;
+		font-weight: 500;
+		color: var(--accent-ink);
+		background: var(--accent);
 	}
 	.badge.subtle {
-		color: var(--accent-cyan, #33ffb2);
-		background: rgba(51, 255, 178, 0.12);
-		border: 1px solid rgba(51, 255, 178, 0.35);
+		color: var(--accent);
+		background: var(--accent-soft);
+		border: 1px solid var(--border-strong);
 	}
 	.date {
-		font-size: 0.75rem;
-		color: rgba(255, 255, 255, 0.52);
+		font-family: var(--font-mono);
+		font-size: 0.74rem;
+		color: var(--text-subtle);
 	}
 	.showcase-card h2 {
 		margin: 0;
-		font-size: 1.25rem;
+		font-size: 1.28rem;
+		font-weight: 600;
+		letter-spacing: -0.015em;
 	}
 	.showcase-card h2 a {
-		color: #f3fff9;
+		color: var(--text-strong);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	.showcase-card h2 a:hover {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 	}
 	.summary {
 		margin: 0;
-		font-size: 0.88rem;
-		line-height: 1.6;
-		color: rgba(255, 255, 255, 0.76);
+		font-size: 0.94rem;
+		line-height: 1.65;
+		color: var(--text-muted);
 		flex: 1;
 	}
 	.tags {
@@ -222,103 +236,120 @@
 		padding: 0;
 	}
 	.tags li {
-		padding: 0.15rem 0.5rem;
+		padding: 0.16rem 0.5rem;
+		font-family: var(--font-mono);
 		font-size: 0.72rem;
 		border-radius: 4px;
-		border: 1px solid rgba(51, 255, 178, 0.2);
-		color: rgba(255, 255, 255, 0.7);
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--border);
+		color: var(--text-subtle);
 	}
 	.card-actions {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.65rem;
-		margin-top: 0.35rem;
+		margin-top: 0.25rem;
 	}
 	.btn {
 		display: inline-block;
-		padding: 0.45rem 0.85rem;
-		border-radius: 4px;
-		border: 1px solid rgba(51, 255, 178, 0.4);
-		color: var(--accent-cyan, #33ffb2);
+		padding: 0.5rem 0.95rem;
+		border-radius: 6px;
+		border: 1px solid var(--border);
+		color: var(--text);
 		text-decoration: none;
-		font-size: 0.82rem;
+		font-size: 0.86rem;
+		font-weight: 500;
 		transition:
-			background 0.15s,
-			color 0.15s;
+			background-color 0.15s ease,
+			border-color 0.15s ease,
+			color 0.15s ease;
 	}
 	.btn:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		border-color: var(--border-strong);
+		color: var(--accent-hover);
 	}
 	.btn.primary {
-		background: rgba(51, 255, 178, 0.14);
-		font-weight: 600;
+		background: var(--accent-soft);
+		border-color: var(--border-strong);
+		color: var(--accent);
+	}
+	.btn.primary:hover {
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 
 	.recent-notes {
-		padding-top: 1.5rem;
-		border-top: 1px solid rgba(51, 255, 178, 0.16);
+		padding-top: 2rem;
+		border-top: 1px solid var(--border);
 	}
 	.section-head {
 		display: flex;
 		align-items: baseline;
 		justify-content: space-between;
 		gap: 1rem;
-		margin-bottom: 1rem;
+		margin-bottom: 1.15rem;
 	}
 	.section-head h2 {
 		margin: 0;
 		font-size: 1.15rem;
-		color: var(--accent-cyan, #33ffb2);
+		font-weight: 600;
+		color: var(--text-strong);
 	}
 	.view-all {
-		font-size: 0.82rem;
-		color: rgba(255, 255, 255, 0.7);
+		font-size: 0.86rem;
+		color: var(--accent);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	.view-all:hover {
-		color: var(--neon, #00ff00);
+		color: var(--accent-hover);
 	}
 	.notes-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 		gap: 1rem;
 	}
 	.note-card {
 		display: flex;
 		flex-direction: column;
 		gap: 0.45rem;
-		padding: 1rem 1.1rem;
-		background: rgba(10, 28, 25, 0.62);
-		border: 1px solid rgba(51, 255, 178, 0.18);
-		border-radius: 6px;
+		padding: 1.15rem 1.25rem;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: 8px;
 		text-decoration: none;
 		color: inherit;
-		transition: border-color 0.15s;
+		transition:
+			border-color 0.15s ease,
+			background-color 0.15s ease;
 	}
 	.note-card:hover {
-		border-color: rgba(51, 255, 178, 0.55);
+		background: var(--surface-hover);
+		border-color: var(--border-strong);
 	}
 	.note-date {
+		font-family: var(--font-mono);
 		font-size: 0.72rem;
-		color: rgba(255, 255, 255, 0.5);
+		color: var(--text-subtle);
 	}
 	.note-card h3 {
 		margin: 0;
-		font-size: 0.96rem;
-		color: #f3fff9;
+		font-size: 0.98rem;
+		font-weight: 600;
+		color: var(--text-strong);
 	}
 	.note-card p {
 		margin: 0;
-		font-size: 0.8rem;
-		line-height: 1.5;
-		color: rgba(255, 255, 255, 0.68);
+		font-size: 0.86rem;
+		line-height: 1.55;
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 768px) {
 		.hero {
 			flex-direction: column;
 			align-items: flex-start;
+			gap: 1.5rem;
 		}
 		.hero-visual {
 			align-self: center;

@@ -37,17 +37,19 @@
 
 <style>
 	.page-head {
-		margin-bottom: 1.75rem;
+		margin-bottom: 2rem;
 	}
 	h1 {
-		margin: 0 0 0.4rem;
-		font-size: 1.6rem;
-		color: var(--accent-cyan, #33ffb2);
+		margin: 0 0 0.45rem;
+		font-size: 1.85rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+		color: var(--text-strong);
 	}
 	.page-head p {
 		margin: 0;
-		font-size: 0.9rem;
-		color: rgba(255, 255, 255, 0.7);
+		font-size: 0.96rem;
+		color: var(--text-muted);
 	}
 	.list {
 		display: flex;
@@ -55,45 +57,57 @@
 		gap: 1rem;
 	}
 	.item-card {
-		padding: 1.35rem 1.5rem;
-		background: rgba(10, 28, 25, 0.78);
-		border: 1px solid rgba(51, 255, 178, 0.22);
-		border-radius: 8px;
+		padding: 1.5rem 1.6rem;
+		background: var(--surface);
+		border: 1px solid var(--border);
+		border-radius: 10px;
+		transition:
+			border-color 0.15s ease,
+			background-color 0.15s ease;
+	}
+	.item-card:hover {
+		background: var(--surface-hover);
+		border-color: var(--border-strong);
 	}
 	.meta-row {
 		display: flex;
 		align-items: center;
 		gap: 0.75rem;
-		margin-bottom: 0.4rem;
+		margin-bottom: 0.45rem;
 	}
 	.date {
-		font-size: 0.76rem;
-		color: rgba(255, 255, 255, 0.52);
+		font-family: var(--font-mono);
+		font-size: 0.74rem;
+		color: var(--text-subtle);
 	}
 	.pinned-badge {
-		padding: 0.15rem 0.5rem;
+		padding: 0.16rem 0.55rem;
 		border-radius: 999px;
+		font-family: var(--font-mono);
 		font-size: 0.7rem;
-		font-weight: 600;
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		font-weight: 500;
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 	h2 {
 		margin: 0 0 0.5rem;
-		font-size: 1.2rem;
+		font-size: 1.24rem;
+		font-weight: 600;
+		letter-spacing: -0.015em;
 	}
 	h2 a {
-		color: #f3fff9;
+		color: var(--text-strong);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	h2 a:hover {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 	}
 	.item-card p {
-		margin: 0 0 0.75rem;
-		font-size: 0.88rem;
-		line-height: 1.6;
-		color: rgba(255, 255, 255, 0.75);
+		margin: 0 0 0.85rem;
+		font-size: 0.94rem;
+		line-height: 1.65;
+		color: var(--text-muted);
 	}
 	.tags {
 		display: flex;
@@ -104,10 +118,12 @@
 		padding: 0;
 	}
 	.tags li {
-		padding: 0.15rem 0.5rem;
+		padding: 0.16rem 0.5rem;
+		font-family: var(--font-mono);
 		font-size: 0.72rem;
-		border: 1px solid rgba(51, 255, 178, 0.2);
+		background: rgba(255, 255, 255, 0.04);
+		border: 1px solid var(--border);
 		border-radius: 4px;
-		color: rgba(255, 255, 255, 0.7);
+		color: var(--text-subtle);
 	}
 </style>

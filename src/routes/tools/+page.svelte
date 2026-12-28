@@ -13,7 +13,7 @@
 	}
 	h1 {
 		margin: 0 0 0.5rem;
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--text-strong);
 	}
 	.muted {
 		margin: 0;

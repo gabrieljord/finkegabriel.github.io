@@ -53,49 +53,49 @@
 
 <style>
 	.artifacts {
-		margin-top: 2.5rem;
-		padding-top: 1.5rem;
-		border-top: 1px solid rgba(51, 255, 178, 0.25);
+		margin-top: 2.75rem;
+		padding-top: 1.75rem;
+		border-top: 1px solid var(--border);
 	}
 	h2 {
 		margin: 0 0 1rem;
 		font-size: 1.1rem;
-		color: var(--accent-cyan, #33ffb2);
+		font-weight: 600;
+		color: var(--text-strong);
 	}
 	.artifact-links {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.75rem;
+		gap: 0.7rem;
 	}
 	.artifact-btn {
 		display: inline-block;
-		padding: 0.5rem 0.95rem;
-		border: 1px solid rgba(51, 255, 178, 0.45);
-		border-radius: 4px;
-		color: var(--accent-cyan, #33ffb2);
+		padding: 0.52rem 0.98rem;
+		border: 1px solid var(--border-strong);
+		border-radius: 6px;
+		color: var(--accent);
 		text-decoration: none;
-		font-size: 0.85rem;
+		font-size: 0.86rem;
+		font-weight: 500;
 		transition:
-			background 0.15s,
-			color 0.15s,
-			border-color 0.15s;
+			background-color 0.15s ease,
+			color 0.15s ease,
+			border-color 0.15s ease;
 	}
 	.artifact-btn:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 	.artifact-btn.primary {
-		background: rgba(51, 255, 178, 0.14);
-		border-color: var(--accent-cyan, #33ffb2);
-		font-weight: 600;
+		background: var(--accent-soft);
 	}
 	.artifact-btn.subtle {
-		border-color: rgba(255, 255, 255, 0.25);
-		color: rgba(255, 255, 255, 0.8);
+		border-color: var(--border);
+		color: var(--text-muted);
 	}
 	.artifact-btn.subtle:hover {
-		background: rgba(255, 255, 255, 0.12);
-		color: #fff;
-		border-color: rgba(255, 255, 255, 0.45);
+		background: var(--surface-hover);
+		color: var(--text-strong);
+		border-color: var(--border-strong);
 	}
 </style>

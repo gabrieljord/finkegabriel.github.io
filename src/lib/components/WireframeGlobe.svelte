@@ -20,12 +20,12 @@
 	}
 
 	function drawGlobe(ctx: CanvasRenderingContext2D, t: number) {
-		const rotY = t * 0.00035;
+		const rotY = t * 0.0002;
 		ctx.clearRect(0, 0, size, size);
 
 		const latSteps = 9;
 		const lonSteps = 12;
-		const strokeColor = 'rgba(51, 255, 178, 0.85)';
+		const strokeColor = 'rgba(126, 196, 168, 0.38)';
 
 		for (let i = 1; i < latSteps; i++) {
 			const phi = (Math.PI * i) / latSteps;
@@ -104,6 +104,6 @@
 		display: block;
 		max-width: 100%;
 		height: auto;
-		filter: drop-shadow(0 0 8px rgba(51, 255, 178, 0.3));
+		opacity: 0.9;
 	}
 </style>

@@ -14,7 +14,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
-		href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
 		rel="stylesheet"
 	/>
 </svelte:head>
@@ -63,23 +63,9 @@
 
 <style>
 	.shell {
-		--bg-dark: #0a1c19;
-		--accent-cyan: #33ffb2;
-		--accent-cyan-light: #66ffb2;
-		--green-dark: #144f18;
-		--neon: #00ff00;
-		--text: #e0e0e0;
-		--text-muted: rgba(255, 255, 255, 0.58);
-		--glass: rgba(10, 28, 25, 0.88);
-		--surface: rgba(10, 28, 25, 0.72);
-		--border: rgba(51, 255, 178, 0.2);
-		font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+		font-family: var(--font-sans);
 		min-height: 100vh;
-		background: var(--bg-dark);
-		background-image:
-			linear-gradient(rgba(0, 255, 0, 0.03) 1px, transparent 1px),
-			linear-gradient(90deg, rgba(0, 255, 0, 0.03) 1px, transparent 1px);
-		background-size: 24px 24px;
+		background: var(--bg);
 		color: var(--text);
 		display: flex;
 		flex-direction: column;
@@ -89,42 +75,47 @@
 		position: sticky;
 		top: 0;
 		z-index: 10;
-		background: var(--glass);
+		background: var(--surface-header);
 		border-bottom: 1px solid var(--border);
-		backdrop-filter: blur(8px);
+		backdrop-filter: blur(10px);
 	}
 	.header-inner {
-		max-width: 1120px;
+		max-width: 1060px;
 		margin: 0 auto;
-		padding: 0.75rem 1.25rem;
+		padding: 0.9rem 1.5rem;
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
 		gap: 1rem;
 	}
 	.logo {
-		font-weight: 600;
-		color: var(--accent-cyan);
-		text-shadow: 0 0 12px rgba(51, 255, 178, 0.45);
-		letter-spacing: 0.05em;
+		font-family: var(--font-mono);
+		font-size: 0.95rem;
+		font-weight: 500;
+		color: var(--text-strong);
+		letter-spacing: -0.01em;
 		text-decoration: none;
+		transition: color 0.15s ease;
+	}
+	.logo:hover {
+		color: var(--accent);
 	}
 	.nav-links {
 		display: flex;
 		gap: 1.5rem;
 	}
 	.nav-links a {
-		color: var(--text);
+		color: var(--text-muted);
 		text-decoration: none;
 		font-size: 0.9rem;
-		transition:
-			color 0.2s,
-			text-shadow 0.2s;
+		font-weight: 500;
+		transition: color 0.15s ease;
 	}
-	.nav-links a:hover,
+	.nav-links a:hover {
+		color: var(--text-strong);
+	}
 	.nav-links a.active {
-		color: var(--neon);
-		text-shadow: 0 0 8px rgba(0, 255, 0, 0.4);
+		color: var(--accent);
 	}
 
 	.main {
@@ -132,21 +123,21 @@
 		width: 100%;
 	}
 	.main-inner {
-		max-width: 1120px;
+		max-width: 1060px;
 		margin: 0 auto;
-		padding: 2rem 1.25rem 3rem;
+		padding: 2.5rem 1.5rem 4rem;
 	}
 
 	.footer {
-		background: rgba(10, 28, 25, 0.92);
-		border-top: 1px solid rgba(51, 255, 178, 0.16);
-		font-size: 0.78rem;
-		color: var(--text-muted);
+		background: var(--bg);
+		border-top: 1px solid var(--border);
+		font-size: 0.84rem;
+		color: var(--text-subtle);
 	}
 	.footer-inner {
-		max-width: 1120px;
+		max-width: 1060px;
 		margin: 0 auto;
-		padding: 1.1rem 1.25rem;
+		padding: 1.35rem 1.5rem;
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
@@ -155,14 +146,18 @@
 	}
 	.availability {
 		margin: 0;
-		line-height: 1.5;
+		line-height: 1.55;
 	}
 	.footer a {
-		color: var(--accent-cyan);
+		color: var(--text-muted);
 		text-decoration: none;
+		transition: color 0.15s ease;
 	}
 	.footer a:hover {
-		color: var(--neon);
+		color: var(--accent);
+	}
+	.availability a {
+		color: var(--accent);
 	}
 	.footer-links {
 		display: flex;
@@ -172,9 +167,13 @@
 	@media (max-width: 600px) {
 		.header-inner {
 			flex-wrap: wrap;
+			padding: 0.8rem 1.15rem;
+		}
+		.main-inner {
+			padding: 1.75rem 1.15rem 3rem;
 		}
 		.nav-links {
-			gap: 1rem;
+			gap: 1.1rem;
 		}
 	}
 </style>

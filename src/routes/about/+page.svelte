@@ -37,7 +37,7 @@
 		<div class="contact-actions">
 			<a
 				href="mailto:gabriel.finke98@gmail.com"
-				class="contact-btn"
+				class="contact-btn primary"
 				use:trackClick={{ slug: attributionSlug, eventType: 'contact_click' }}
 			>
 				gabriel.finke98@gmail.com
@@ -46,7 +46,7 @@
 				href="https://www.linkedin.com/in/gabriel-finke-1a647b229"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="contact-btn subtle"
+				class="contact-btn"
 				use:trackClick={{ slug: attributionSlug, eventType: 'contact_click' }}
 			>
 				LinkedIn
@@ -59,26 +59,27 @@
 	.about-page {
 		display: flex;
 		flex-direction: column;
-		gap: 1.75rem;
-		max-width: 800px;
+		gap: 1.5rem;
+		max-width: 780px;
 		margin: 0 auto;
 	}
 	.availability-note {
-		padding: 1.5rem;
-		background: rgba(10, 28, 25, 0.78);
-		border: 1px solid rgba(51, 255, 178, 0.22);
+		padding: 1.6rem;
+		background: var(--surface);
+		border: 1px solid var(--border);
 		border-radius: 10px;
 	}
 	h2 {
 		margin: 0 0 0.65rem;
 		font-size: 1.15rem;
-		color: var(--accent-cyan, #33ffb2);
+		font-weight: 600;
+		color: var(--text-strong);
 	}
 	p {
-		margin: 0 0 1.1rem;
-		font-size: 0.9rem;
-		line-height: 1.65;
-		color: rgba(255, 255, 255, 0.78);
+		margin: 0 0 1.2rem;
+		font-size: 0.95rem;
+		line-height: 1.7;
+		color: var(--text-muted);
 	}
 	.contact-actions {
 		display: flex;
@@ -87,23 +88,29 @@
 	}
 	.contact-btn {
 		display: inline-block;
-		padding: 0.5rem 0.95rem;
-		border: 1px solid var(--accent-cyan, #33ffb2);
-		border-radius: 4px;
-		color: var(--accent-cyan, #33ffb2);
+		padding: 0.52rem 1rem;
+		border: 1px solid var(--border);
+		border-radius: 6px;
+		color: var(--text);
 		text-decoration: none;
-		font-size: 0.85rem;
+		font-size: 0.88rem;
+		font-weight: 500;
+		transition:
+			background-color 0.15s ease,
+			border-color 0.15s ease,
+			color 0.15s ease;
 	}
 	.contact-btn:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		border-color: var(--border-strong);
+		color: var(--accent-hover);
 	}
-	.contact-btn.subtle {
-		border-color: rgba(255, 255, 255, 0.28);
-		color: rgba(255, 255, 255, 0.82);
+	.contact-btn.primary {
+		background: var(--accent-soft);
+		border-color: var(--border-strong);
+		color: var(--accent);
 	}
-	.contact-btn.subtle:hover {
-		background: rgba(255, 255, 255, 0.12);
-		color: #fff;
+	.contact-btn.primary:hover {
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 </style>

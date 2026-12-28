@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-	<title>{page.status} | Gabe Finke</title>
+	<title>{page.status} | Gabriel Finke</title>
 </svelte:head>
 
 <section class="error-view">
@@ -20,26 +20,30 @@
 		justify-content: center;
 		min-height: 260px;
 		text-align: center;
-		gap: 0.75rem;
+		gap: 0.85rem;
 	}
 	h1 {
 		margin: 0;
+		font-family: var(--font-mono);
 		font-size: 2.5rem;
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--text-strong);
 	}
 	p {
 		margin: 0;
-		color: rgba(255, 255, 255, 0.7);
+		color: var(--text-muted);
 	}
 	a {
-		color: var(--accent-cyan, #33ffb2);
+		color: var(--accent);
 		text-decoration: none;
-		border: 1px solid var(--accent-cyan, #33ffb2);
-		padding: 0.45rem 0.9rem;
-		border-radius: 4px;
+		border: 1px solid var(--border-strong);
+		background: var(--accent-soft);
+		padding: 0.5rem 1rem;
+		border-radius: 6px;
+		font-size: 0.88rem;
+		font-weight: 500;
 	}
 	a:hover {
-		background: var(--accent-cyan, #33ffb2);
-		color: var(--bg-dark, #0a1c19);
+		background: var(--accent);
+		color: var(--accent-ink);
 	}
 </style>
