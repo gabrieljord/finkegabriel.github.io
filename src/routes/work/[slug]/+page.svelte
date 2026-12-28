@@ -1,25 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { loadWorkBySlug, type ContentMeta } from '$lib/content';
+	import type { ContentMeta } from '$lib/content';
 	import { observeEngagedRead, trackClick, trackEvent } from '$lib/telemetry';
 	import CaseStudyArtifacts from '$lib/components/CaseStudyArtifacts.svelte';
 	import ModelEmbed from '$lib/components/ModelEmbed.svelte';
 
-	let { data }: { data: { meta: ContentMeta } } = $props();
-	let Article = $state<import('svelte').Component | null>(null);
-
-	$effect(() => {
-		let cancelled = false;
-		const slug = data.meta.slug;
-		void loadWorkBySlug(slug).then((loaded) => {
-			if (!cancelled && loaded) {
-				Article = loaded.component;
-			}
-		});
-		return () => {
-			cancelled = true;
-		};
-	});
+	let { data }: { data: { meta: ContentMeta; component: import('svelte').Component } } = $props();
+	const Article = $derived(data.component);
 
 	onMount(() => {
 		trackEvent(data.meta.slug, 'pageview');
@@ -65,9 +52,7 @@
 	</header>
 
 	<div class="prose">
-		{#if Article}
-			<Article />
-		{/if}
+		<Article />
 	</div>
 
 	{#if data.meta.glbUrl}

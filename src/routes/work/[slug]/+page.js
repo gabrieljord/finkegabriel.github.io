@@ -15,6 +15,7 @@ export async function load({ params }) {
 		error(404, 'Case study not found');
 	}
 	return {
-		meta: entry.meta
+		meta: entry.meta,
+		component: entry.component
 	};
 }

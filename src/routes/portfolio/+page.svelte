@@ -4,7 +4,7 @@
 	const items = [
 		{ label: 'Iceddev', href: '/iceddev' },
 		{ label: 'MedProject', href: '/medproject' },
-		{ label: 'USDA', href: '/bat/USDA' },
+		{ label: 'USDA', href: '/work/usda-htp' },
 		{ label: 'ActiveG', href: '/activeg' }
 	];
 </script>

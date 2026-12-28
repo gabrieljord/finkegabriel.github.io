@@ -21,11 +21,13 @@ export interface ContentModule {
 
 const workMetaModules = import.meta.glob<Partial<ContentMeta>>('/src/content/work/*.svx', {
 	eager: true,
+	query: '?metadata',
 	import: 'metadata'
 });
 
 const noteMetaModules = import.meta.glob<Partial<ContentMeta>>('/src/content/notes/*.svx', {
 	eager: true,
+	query: '?metadata',
 	import: 'metadata'
 });
 
