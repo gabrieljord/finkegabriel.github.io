@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>Gabriel Finke — Spatial Software &amp; Systems</title>
+	<title>Gabriel Jordan — Spatial Software &amp; Systems</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
@@ -20,7 +20,6 @@
 <div class="shell">
 	<header class="header">
 		<div class="header-inner">
-			<a href="/" class="logo">finkegabriel</a>
 			<nav class="nav-links" aria-label="Main navigation">
 				<a href="/" class:active={pathname === '/'}>Home</a>
 				<a href="/work" class:active={pathname.startsWith('/work')}>Work</a>
@@ -83,20 +82,8 @@
 		padding: 0.9rem 1.5rem;
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
+		justify-content: flex-end;
 		gap: 1rem;
-	}
-	.logo {
-		font-family: var(--font-mono);
-		font-size: 0.95rem;
-		font-weight: 500;
-		color: var(--text-strong);
-		letter-spacing: -0.01em;
-		text-decoration: none;
-		transition: color 0.15s ease;
-	}
-	.logo:hover {
-		color: var(--accent);
 	}
 	.nav-links {
 		display: flex;

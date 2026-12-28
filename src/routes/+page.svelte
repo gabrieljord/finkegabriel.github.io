@@ -7,13 +7,13 @@
 </script>
 
 <svelte:head>
-	<title>Gabriel Finke — Spatial Software, Edge Systems &amp; Hardware</title>
+	<title>Gabriel Jordan — Spatial Software, Edge Systems &amp; Hardware</title>
 </svelte:head>
 
 <section class="hero">
 	<div class="hero-copy">
 		<p class="eyebrow">Spatial software · Distributed &amp; edge systems · Functional hardware</p>
-		<h1>Gabriel Finke</h1>
+		<h1>Gabriel Jordan</h1>
 		<p class="bio">
 			Independent systems builder with 9+ years across energy, water utilities, fiber telecom, and
 			production software. I design geospatial platforms, resilient edge workflows, and practical

@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-	<title>Notes | Gabriel Finke</title>
+	<title>Notes | Gabriel Jordan</title>
 </svelte:head>
 
 <section class="index-page">

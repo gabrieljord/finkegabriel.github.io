@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-	<title>{page.status} | Gabriel Finke</title>
+	<title>{page.status} | Gabriel Jordan</title>
 </svelte:head>
 
 <section class="error-view">

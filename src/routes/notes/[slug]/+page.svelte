@@ -13,7 +13,7 @@
 </script>
 
 <svelte:head>
-	<title>{data.meta.title} | Gabriel Finke</title>
+	<title>{data.meta.title} | Gabriel Jordan</title>
 	<meta name="description" content={data.meta.summary} />
 </svelte:head>
 

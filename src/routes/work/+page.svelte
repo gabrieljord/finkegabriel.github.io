@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-	<title>Work | Gabriel Finke</title>
+	<title>Work | Gabriel Jordan</title>
 </svelte:head>
 
 <section class="index-page">

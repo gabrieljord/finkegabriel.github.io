@@ -12,13 +12,13 @@
 </script>
 
 <svelte:head>
-	<title>About | Gabriel Finke</title>
+	<title>About | Gabriel Jordan</title>
 </svelte:head>
 
 <section class="about-page">
 	<ProfileCard
 		image="https://avatars2.githubusercontent.com/u/40010444?s=460&v=4"
-		name="Gabriel Finke"
+		name="Gabriel Jordan"
 		headline="Spatial Software · Distributed & Edge Systems · Functional Hardware"
 		about="Independent systems builder with 9+ years across energy, water utilities, fiber optic telecom, and software development. Based in Phoenix, AZ."
 		email="gabriel.finke98@gmail.com"
