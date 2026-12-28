@@ -1,7 +1,6 @@
 <script>
 	import '../index.css';
 	import { page } from '$app/state';
-	import favicon from '$lib/assets/favicon.svg';
 
 	let { children } = $props();
 
@@ -10,7 +9,6 @@
 
 <svelte:head>
 	<title>Gabriel Finke — Spatial Software &amp; Systems</title>
-	<link rel="icon" href={favicon} />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
