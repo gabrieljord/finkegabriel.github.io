@@ -1,0 +1,24 @@
+---
+slug: "yaris-shelf"
+title: "Toyota Yaris Electronics Workbench Shelf"
+type: "case-study"
+date: "2025-02-01"
+summary: "Custom SolidWorks-designed mobile electronics workbench shelf fitted to a Toyota Yaris interior."
+pinned: false
+demoUrl: "https://www.youtube.com/watch?v=vTI851i4dkA"
+tags: ["hardware", "cad", "solidworks"]
+---
+
+## Operational Framing
+
+Designed a compact electronics workbench shelf inside a Toyota Yaris to organize tools and test gear inside a minimal vehicle footprint.
+
+**Walkthrough:** [Yaris shelf SolidWorks design](https://www.youtube.com/watch?v=vTI851i4dkA)
+
+## Engineering Deep Dive
+
+[Document mounting constraints, clearance measurements, material choices, and load trade-offs.]
+
+## Artifacts & Verification
+
+CAD source binaries are kept in external hardware polyrepos rather than committed to the site repo. Link the release repo via `cadRepo` frontmatter (and an optional Cloudflare R2 `.glb` via `glbUrl`) when published.

@@ -1,0 +1,23 @@
+---
+slug: "cyberdeck-v1"
+title: "Cyberdeck v1"
+type: "case-study"
+date: "2025-01-10"
+summary: "Portable off-grid field computing enclosure concept born out of northern Arizona backcountry trips."
+pinned: false
+tags: ["hardware", "field", "linux"]
+---
+
+## Operational Framing
+
+This started out in the summer of 2020 when a friend and I went camping up in northern Arizona and needed a ruggedized, self-contained computing setup away from reliable power and connectivity.
+
+**Status:** Work in progress.
+
+## Engineering Deep Dive
+
+[Document enclosure architecture, power budget, display/compute trade-offs, and thermal/weatherproofing constraints.]
+
+## Artifacts & Verification
+
+Heavy CAD binaries (`.step`, `.3mf`, `.stl`) stay out of this website repository. Link the external hardware polyrepo via `cadRepo` frontmatter once published so GitHub Releases host downloads cleanly.

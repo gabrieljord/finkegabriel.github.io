@@ -1,42 +1,24 @@
-# sv
+# finkegabriel.github.io
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Personal site and engineering blog built with SvelteKit 2 and Svelte 5.
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
+## Scripts
 
 ```sh
-# create a new project
-npx sv create my-app
+npm run dev      # Start development server
+npm run check    # Sync SvelteKit types and run svelte-check
+npm run build    # Create production build
+npm run preview  # Preview production build
 ```
 
-To recreate this project with the same configuration:
+## Structure
 
-```sh
-# recreate this project
-npx sv create --template minimal --types jsdoc --install npm .
-```
+- `src/routes/` — SvelteKit routes (`/`, `/blog`, `/bat/[id]`, `/post`, `/hireme`, `/portfolio`, `/projects`, `/activeg`, `/iceddev`, `/medproject`, `/privacy-policy`, `/tools`)
+- `src/lib/components/` — Reusable Svelte 5 UI components and migrated blog post components (`blog/`)
+- `src/lib/posts/` — Post registry and image exports
+- `src/lib/assets/` — Bundled images and icons
+- `static/` — Static files copied directly to the build output (`CNAME`, `favicon.ico`, `manifest.json`, `_redirects`, `robots.txt`)
 
-## Developing
+## Deployment Note
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+This project currently uses `@sveltejs/adapter-auto` with static prerendering (`src/routes/+layout.js`). For GitHub Pages static deployment, install `@sveltejs/adapter-static` and switch the adapter in `svelte.config.js`.

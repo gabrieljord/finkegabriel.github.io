@@ -1,0 +1,11 @@
+---
+slug: "circuit-pine"
+title: "Circuit Pine"
+type: "note"
+date: "2023-12-01"
+summary: "Maker/hacker PCB Christmas tree ornament kit project."
+pinned: false
+tags: ["pcb", "hardware", "kits"]
+---
+
+Thank you for your interest in Circuit Pine! This started out in 2022 with wanting to make fun Christmas tree ornaments that embodied the maker/hacker spirit. In 2023 I began offering Circuit Pine in kit form to share that spirit with kids and adults interested in electronics.

@@ -1,0 +1,11 @@
+---
+slug: "telescope-rebuild"
+title: "Telescope Rebuild"
+type: "note"
+date: "2021-05-01"
+summary: "Draft build log covering a mechanical and optical telescope rebuild."
+pinned: false
+tags: ["optics", "hardware"]
+---
+
+Draft build log placeholder for the telescope rebuild.

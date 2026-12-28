@@ -1,0 +1,18 @@
+---
+slug: "hackers-in-the-woods"
+title: "Hackers in the Woods"
+type: "note"
+date: "2022-06-01"
+summary: "Aerial drone photo gallery from field camping and portable hardware testing."
+pinned: false
+tags: ["field", "drone", "hardware"]
+---
+
+<script>
+	import PhotoGallery from '$lib/components/PhotoGallery.svelte';
+	import { hackersPhotos } from '$lib/posts/photos.js';
+</script>
+
+Aerial photos captured during outdoor hardware testing in the woods.
+
+<PhotoGallery photos={hackersPhotos} />

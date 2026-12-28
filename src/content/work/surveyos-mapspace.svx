@@ -1,0 +1,31 @@
+---
+slug: "surveyos-mapspace"
+title: "SurveyOS & MapSpace"
+type: "case-study"
+date: "2026-12-28"
+summary: "Field-ready spatial operating environment and mapping workspace for high-throughput geospatial workflows."
+pinned: true
+tags: ["gis", "spatial", "edge", "systems"]
+---
+
+## Operational Framing
+
+**Problem statement:** Field and office GIS teams routinely split work across disconnected desktop tools, fragile file exports, and manual QA loops.
+
+**Bottleneck:** [Replace with the specific SurveyOS & MapSpace bottleneck — e.g., ingestion latency, sync reliability, or operator turnaround time.]
+
+**Measurable outcome:** [Replace with verified production metrics once ready.]
+
+## Engineering Deep Dive
+
+### Architecture & Trade-Offs
+
+[Add architecture diagram, core components, data flow, and storage/sync design between SurveyOS and MapSpace.]
+
+### Failure Modes & Rejected Alternatives
+
+[Document offline/edge sync failure modes, spatial indexing constraints, and why alternative architectures were rejected.]
+
+## Artifacts & Verification
+
+[Set `demoUrl`, `repoUrl`, and (if applicable) `cadRepo` / `glbUrl` in frontmatter to wire live CTA links and Cloudflare D1 intent-tracking events automatically.]

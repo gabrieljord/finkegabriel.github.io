@@ -1,0 +1,11 @@
+---
+slug: "disclaimer"
+title: "My Promise to You the Reader"
+type: "note"
+date: "2024-11-01"
+summary: "Editorial note and affiliate link disclosure policy."
+pinned: false
+tags: ["meta"]
+---
+
+Editorial disclaimer draft.

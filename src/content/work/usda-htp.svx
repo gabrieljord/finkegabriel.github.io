@@ -1,0 +1,49 @@
+---
+slug: "usda-htp"
+title: "USDA High-Throughput Phenotyping"
+type: "case-study"
+date: "2020-08-15"
+summary: "Sensor integration and field-mapping operations for NIR/RGB crop phenotyping and automated seed counting at USDA ALARC."
+pinned: false
+repoUrl: "https://github.com/finkegabriel/USDA_Internship/blob/main/seed_counter/seed_counter.py"
+tags: ["gis", "hardware", "python", "agriculture"]
+---
+
+<script>
+	import usdaMap from '$lib/assets/posts/usda/first.png';
+</script>
+
+## Operational Framing
+
+In the summer of 2020 at the USDA's ALARC facility in Maricopa, Arizona, High-Throughput Phenotyping (HTP) researchers needed reliable field imagery and repeatable seed-counting hardware intake across 100+ genetically distinct Guayule and Soybean plots.
+
+**Bottleneck:** Data collection required coordinating an aging converted spray tractor ("Hamby"), dual-channel optical sensors, and manual hardware integration across a remote-first COVID-19 schedule with only one onsite day per week.
+
+**Outcome:** Successfully instrumented, calibrated, and mapped two soybean fields and four additional guayule fields while integrating the camera, barcode reader, and scale pipeline for seed counting.
+
+## Engineering Deep Dive
+
+### Tractor Platform ("Hamby")
+
+Hamby was adapted from an ALARC pest-control spray tractor fitted with an overhead gantry carrying a two-channel Near Infrared (NIR) and CCD RGB camera plus side-mounted sensors. Driving at roughly 5 mph, the rig passively captured imagery spanning four crop rows per pass. Stitched imagery fed a processing pipeline to compute canopy green index across 100+ plots—pairing physical phenotyping measurements with parent-trait genotyping research.
+
+Because onsite access was limited to one day per week for two months, each run involved a 1-hour commute, sensor setup and calibration, a 30-minute drive out to the fields, and methodical route coverage to keep data consistent across passes.
+
+<figure class="inline-media">
+	<img src={usdaMap} alt="USDA ALARC field route map" width="280" height="336" />
+	<figcaption>Rough field-mapping route covered across ALARC test plots.</figcaption>
+</figure>
+
+### Seed Counting Hardware Integration
+
+Alongside the existing ML and optical processing code, I integrated the physical station hardware so samples could be scanned, weighed, and photographed consistently:
+
+- Canon T7i camera
+- WoneNice USB laser barcode scanner
+- Digital kitchen scale
+
+The Python integration code is archived in the linked GitHub repository.
+
+## Artifacts & Verification
+
+Parts reference: [WoneNice USB Laser Barcode Scanner](https://www.amazon.com/gp/product/B00LE5VV1C/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B00LE5VV1C&linkCode=as2&tag=gfinke1019-20&linkId=5b9f56e5f85eb4cb26c4a5449f17b1a9)

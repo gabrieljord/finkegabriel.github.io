@@ -1,0 +1,11 @@
+---
+slug: "drone"
+title: "Drone Build"
+type: "note"
+date: "2021-04-01"
+summary: "Draft build log for aerial platform work."
+pinned: false
+tags: ["drone", "hardware"]
+---
+
+Draft build log placeholder for drone platform work.

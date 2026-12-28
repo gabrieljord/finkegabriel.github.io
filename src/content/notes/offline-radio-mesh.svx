@@ -1,0 +1,11 @@
+---
+slug: "offline-radio-mesh"
+title: "Offline Radio Mesh Network"
+type: "note"
+date: "2022-09-01"
+summary: "Draft build log exploring off-grid radio mesh communication."
+pinned: false
+tags: ["rf", "mesh", "edge"]
+---
+
+Draft build log placeholder for offline radio mesh experiments.

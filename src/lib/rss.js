@@ -1,1 +1,0 @@
-var RSS = require('rss');
