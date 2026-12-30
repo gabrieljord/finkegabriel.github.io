@@ -15,7 +15,7 @@
 		<p class="eyebrow">Spatial software · Distributed &amp; edge systems · Functional hardware</p>
 		<h1>Gabriel Jordan</h1>
 		<p class="bio">
-			Independent systems builder with 9+ years across energy, water utilities, fiber telecom, and
+			Systems builder with 9 years across energy, water utilities, fiber telecom, and
 			production software. I design geospatial platforms, resilient edge workflows, and practical
 			field hardware that turn messy operational data into reliable decisions.
 		</p>

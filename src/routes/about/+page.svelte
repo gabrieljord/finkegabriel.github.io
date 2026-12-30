@@ -20,11 +20,11 @@
 		image="https://avatars2.githubusercontent.com/u/40010444?s=460&v=4"
 		name="Gabriel Jordan"
 		headline="Spatial Software · Distributed & Edge Systems · Functional Hardware"
-		about="Independent systems builder with 9+ years across energy, water utilities, fiber optic telecom, and software development. Based in Phoenix, AZ."
+		about="Systems builder with 9 years across energy, water utilities, fiber optic telecom, and software development. Based in Phoenix, AZ."
 		email="gabriel.finke98@gmail.com"
 		location="Phoenix, AZ"
-		linkedinUrl="https://www.linkedin.com/in/gabriel-finke-1a647b229"
-		githubUrl="https://github.com/finkegabriel"
+		linkedinUrl="https://www.linkedin.com/in/gabriel-jordan-1a647b229/"
+		githubUrl="https://github.com/gabrieljordan"
 	/>
 
 	<div class="availability-note">
